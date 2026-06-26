@@ -1,0 +1,23 @@
+fast api is modern web framework
+
+built on top of starlette which is light weight  ASGI framework
+
+
+first create v environment
+python -m venv .venv
+now active v env
+source  ./.venv/bin/activate
+
+create entrypoint 
+main.py
+
+install fastapi 
+with standard asgi server uvicorn
+run cmd 
+pip install "fastapi[standard]"
+
+then after writing into the file run the server with uvicorn
+fastapi dev main.py 
+
+interactive doc with swagger by default
+/docs
